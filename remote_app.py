@@ -11,7 +11,7 @@ import webbrowser
 
 from remote_client import ROOT, EXTRACTORS, load_config, run_job, save_json, Connection
 
-PRESETS={'RTMW 포함 새 학습 후보':('rtmw-candidates',),'RTMW 포함 잠정 후보':('rtmw-candidate',),'차렷·새순서 후보 전체':('standing',),'차렷·새순서 잠정 후보':('standing-candidate',),'추천 결합 BiLSTM (98라벨)':('release',),'새 결합 12개 (98·97·74)':('domain12',),
+PRESETS={'RTMW R3·R5 후속 후보':('rtmw-followup',),'RTMW 후속 아키텍처별 후보':('rtmw-followup-candidate',),'RTMW 포함 새 학습 후보':('rtmw-candidates',),'RTMW 포함 잠정 후보':('rtmw-candidate',),'차렷·새순서 후보 전체':('standing',),'차렷·새순서 잠정 후보':('standing-candidate',),'추천 결합 BiLSTM (98라벨)':('release',),'새 결합 12개 (98·97·74)':('domain12',),
          '이전 통합 10개':('new10',),'기존 문장 10개':('old10',),'이전 20개':('native20',),
          '전체 모델':('all',),'목록에서 직접 선택':()}
 
@@ -68,7 +68,7 @@ class App:
         choices = ttk.LabelFrame(pane, text="3. 서버에서 실행할 분석", padding=10)
         choices.pack(fill="x")
         self.extractors, self.models = {}, {}
-        labels = dict(dwpose="DWPose-L", hybrid="hybrid (미보정)", rtmw="RTMW-x 384 (미보정)", mediapipe="MediaPipe (CPU)",
+        labels = dict(dwpose="DWPose-L", hybrid="hybrid (미보정)", rtmw="RTMW-x 384 (모델별 보정)", mediapipe="MediaPipe (CPU)",
                       **{"rtmw-hand": "RTMW + Hand", "rtmdet-hand": "RTMDet-Hand"})
         for i, name in enumerate(EXTRACTORS):
             value = tk.BooleanVar(value=name == "mediapipe")

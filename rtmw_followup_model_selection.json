@@ -1,0 +1,99 @@
+{
+  "schema": "sms-rtmw-selection-v1",
+  "models": [
+    {
+      "id": "rtmw-data-p0-tcn-u97-seed42",
+      "checkpoint_sha256": "f6651deba4af8fa40d99c1aea2a5ec5bd977ff9a16db6868d77ab4f23e719088"
+    },
+    {
+      "id": "rtmw-data-p1-tcn-u97-seed42",
+      "checkpoint_sha256": "bfb2639845d3086445ddcea5b4e261ef6194f7e85de334aeb58624771093ea3b"
+    },
+    {
+      "id": "rtmw-data-p2-tcn-u97-seed42",
+      "checkpoint_sha256": "2db3a94faad712a1eae3188a3360c61501aceba0f2309bfc476b4e4f84f04725"
+    },
+    {
+      "id": "rtmw-data-p3-bilstm-u97-seed123",
+      "checkpoint_sha256": "9dc77f26aa0a4fa02559a6926053910c87399ad69439dbb69421c3df5db1f88e"
+    },
+    {
+      "id": "rtmw-data-p4-bilstm-u97-seed123",
+      "checkpoint_sha256": "6ecf3a5a1624b637316cc0c6b3c4d135777726ecd63ed13f7fb1e7d3d3bf4358"
+    },
+    {
+      "id": "rtmw-data-p5-bilstm-u97-seed123",
+      "checkpoint_sha256": "9b4e84d46801cc12aa764725366ca389b008512b14b09ffc3b8bc4687ba96590"
+    },
+    {
+      "id": "rtmw-data-p1-tcn-u97-seed2026",
+      "checkpoint_sha256": "bc88577dfe7f539055e2649b9642c6b36f395206d4fae306907a77a537cfcc43"
+    },
+    {
+      "id": "rtmw-data-p5-bilstm-u97-seed2026",
+      "checkpoint_sha256": "7fc60d6ec2ae17eb5a85d1fa33ddc622abc92fd115e597690df7ef6fc03d6e1d"
+    }
+  ],
+  "provisional_recommendation": "rtmw-data-p5-bilstm-u97-seed2026",
+  "recommendations_by_architecture": {
+    "tcn": "rtmw-data-p1-tcn-u97-seed2026",
+    "bilstm": "rtmw-data-p5-bilstm-u97-seed2026"
+  },
+  "actual_unseen_camera_validated": false,
+  "selection": "REAL08 and reserved common-source synthetic diagnostic-dev only; no Test selection",
+  "default_policy": "preserve previous release and all48 original records",
+  "mandatory_emergency": [
+    "가능",
+    "간호사",
+    "감염병",
+    "골절",
+    "괜찮다",
+    "구급차",
+    "급하다",
+    "나빠지다",
+    "눈",
+    "답답",
+    "당뇨병",
+    "돕다",
+    "두근거리다",
+    "듣다",
+    "떨다",
+    "머리",
+    "모르다",
+    "목",
+    "몸",
+    "방금",
+    "병원",
+    "불가능",
+    "붓다",
+    "상처",
+    "수어",
+    "숨차다",
+    "쓰러지다",
+    "아프다",
+    "알다",
+    "어떻게",
+    "얼굴",
+    "오른쪽",
+    "왼쪽",
+    "의사",
+    "임신",
+    "입",
+    "입원",
+    "제발",
+    "중독",
+    "찔리다",
+    "체온",
+    "치료",
+    "통역사",
+    "통증",
+    "팔",
+    "혈액형",
+    "화상",
+    "환자",
+    "회복"
+  ],
+  "unsupported_training_glosses": [
+    "다리"
+  ]
+}
