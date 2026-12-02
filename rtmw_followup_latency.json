@@ -1,0 +1,116 @@
+{
+  "scope": "same-session batch1 RTMW features through SDK calibrated output; excludes extraction/network/LLM",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "sample_ids": [
+    "NIA_SL_SEN0005_REAL17_D",
+    "NIA_SL_SEN0218_REAL17_F",
+    "NIA_SL_SEN0420_REAL17_L",
+    "NIA_SL_SEN0446_REAL17_R",
+    "NIA_SL_SEN0555_REAL17_U",
+    "NIA_SL_SEN0639_REAL17_D",
+    "NIA_SL_SEN0686_REAL17_F",
+    "NIA_SL_SEN0732_REAL17_L",
+    "NIA_SL_SEN0758_REAL17_R",
+    "NIA_SL_SEN0806_REAL17_U",
+    "NIA_SL_SEN0845_REAL17_D",
+    "NIA_SL_SEN1057_REAL17_F",
+    "NIA_SL_SEN1097_REAL17_L",
+    "NIA_SL_SEN1151_REAL17_R",
+    "NIA_SL_SEN1179_REAL17_U",
+    "NIA_SL_SEN1227_REAL17_D",
+    "NIA_SL_SEN1478_REAL17_F",
+    "NIA_SL_SEN1514_REAL17_L",
+    "NIA_SL_SEN1590_REAL17_R",
+    "NIA_SL_SEN1657_REAL17_U",
+    "NIA_SL_SEN1694_REAL17_D",
+    "NIA_SL_SEN1825_REAL17_F",
+    "NIA_SL_SEN1851_REAL17_L",
+    "NIA_SL_SEN1945_REAL17_U",
+    "NIA_SL_WORD0003_REAL17_D",
+    "NIA_SL_WORD0033_REAL17_R",
+    "NIA_SL_WORD0064_REAL17_L",
+    "NIA_SL_WORD0163_REAL17_D",
+    "NIA_SL_WORD0187_REAL17_U",
+    "NIA_SL_WORD0331_REAL17_R",
+    "NIA_SL_WORD0612_REAL17_F",
+    "NIA_SL_WORD0694_REAL17_D",
+    "NIA_SL_WORD1096_REAL17_U",
+    "NIA_SL_WORD1111_REAL17_L",
+    "NIA_SL_WORD1152_REAL17_F",
+    "NIA_SL_WORD1194_REAL17_D",
+    "NIA_SL_WORD1229_REAL17_R",
+    "NIA_SL_WORD1254_REAL17_L",
+    "NIA_SL_WORD1282_REAL17_F",
+    "NIA_SL_WORD1343_REAL17_U",
+    "NIA_SL_WORD1376_REAL17_R",
+    "NIA_SL_WORD1496_REAL17_L",
+    "NIA_SL_WORD1569_REAL17_D",
+    "NIA_SL_WORD1878_REAL17_U",
+    "NIA_SL_WORD2388_REAL17_R",
+    "NIA_SL_WORD2481_REAL17_F",
+    "NIA_SL_WORD2569_REAL17_D",
+    "NIA_SL_WORD2583_REAL17_U"
+  ],
+  "models": [
+    {
+      "model": "rtmw-data-r5-tcn-u97-seed42",
+      "n": 48,
+      "p50_ms": 3.233839524909854,
+      "p95_ms": 5.272405245341361
+    },
+    {
+      "model": "rtmw-data-r3-bilstm-u97-seed123",
+      "n": 48,
+      "p50_ms": 3.15303448587656,
+      "p95_ms": 4.687551246024668
+    },
+    {
+      "model": "rtmw-data-p0-tcn-u97-seed42",
+      "n": 48,
+      "p50_ms": 2.5164938997477293,
+      "p95_ms": 2.8383558616042137
+    },
+    {
+      "model": "rtmw-data-p1-tcn-u97-seed42",
+      "n": 48,
+      "p50_ms": 2.5139169301837683,
+      "p95_ms": 2.846691873855889
+    },
+    {
+      "model": "rtmw-data-p2-tcn-u97-seed42",
+      "n": 48,
+      "p50_ms": 2.4966683704406023,
+      "p95_ms": 2.8440839145332575
+    },
+    {
+      "model": "rtmw-data-p3-bilstm-u97-seed123",
+      "n": 48,
+      "p50_ms": 3.143111476674676,
+      "p95_ms": 4.575601778924465
+    },
+    {
+      "model": "rtmw-data-p4-bilstm-u97-seed123",
+      "n": 48,
+      "p50_ms": 3.1768628396093845,
+      "p95_ms": 4.712933814153075
+    },
+    {
+      "model": "rtmw-data-p5-bilstm-u97-seed123",
+      "n": 48,
+      "p50_ms": 3.1720586121082306,
+      "p95_ms": 4.676391487009823
+    },
+    {
+      "model": "rtmw-data-p1-tcn-u97-seed2026",
+      "n": 48,
+      "p50_ms": 2.527617383748293,
+      "p95_ms": 2.838053391315043
+    },
+    {
+      "model": "rtmw-data-p5-bilstm-u97-seed2026",
+      "n": 48,
+      "p50_ms": 3.10500618070364,
+      "p95_ms": 4.664717358537018
+    }
+  ]
+}

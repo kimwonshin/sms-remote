@@ -68,7 +68,7 @@ class App:
         choices = ttk.LabelFrame(pane, text="3. 서버에서 실행할 분석", padding=10)
         choices.pack(fill="x")
         self.extractors, self.models = {}, {}
-        labels = dict(dwpose="DWPose-L", hybrid="hybrid (미보정)", rtmw="RTMW-x 384 (미보정)", mediapipe="MediaPipe (CPU)",
+        labels = dict(dwpose="DWPose-L", hybrid="hybrid (미보정)", rtmw="RTMW-x 384 (모델별 보정)", mediapipe="MediaPipe (CPU)",
                       **{"rtmw-hand": "RTMW + Hand", "rtmdet-hand": "RTMDet-Hand"})
         for i, name in enumerate(EXTRACTORS):
             value = tk.BooleanVar(value=name == "mediapipe")
